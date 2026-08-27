@@ -1,0 +1,63 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "Railway Infrastructure Event Detection using Machine Learning"
+abstract: >-
+  Machine learning framework for detecting critical events in railway
+  infrastructure from vibration signals recorded by trackside accelerometers.
+  Benchmarks thirteen classification algorithms across six feature selection
+  strategies, with cross-sensor transferability analysis.
+type: software
+license: MIT
+repository-code: "https://github.com/AminAI-eng/railway-event-detection"
+authors:
+  - family-names: Amin
+    given-names: Mohammad Adoul
+    affiliation: "Luleå University of Technology"
+    email: mohammed.amin.adoul@associated.ltu.se
+  - family-names: Najeh
+    given-names: Taoufik
+    affiliation: "Luleå University of Technology"
+  - family-names: Sridharan
+    given-names: Naveen Venkatesh
+    affiliation: "Luleå University of Technology"
+  - family-names: Ghoul
+    given-names: Abdelhamid
+    affiliation: "Luleå University of Technology"
+  - family-names: Karim
+    given-names: Ramin
+    affiliation: "Luleå University of Technology"
+keywords:
+  - railway
+  - condition monitoring
+  - vibration analysis
+  - machine learning
+  - event detection
+  - feature selection
+preferred-citation:
+  type: article
+  title: >-
+    Enhancing railway infrastructure monitoring with AI: A machine learning
+    approach for event detection
+  journal: "Transportation Engineering"
+  volume: 23
+  start: 100414
+  year: 2026
+  publisher:
+    name: Elsevier
+  doi: "10.1016/j.treng.2025.100414"
+  authors:
+    - family-names: Amin
+      given-names: Mohammad Adoul
+      affiliation: "Luleå University of Technology"
+    - family-names: Najeh
+      given-names: Taoufik
+      affiliation: "Luleå University of Technology"
+    - family-names: Sridharan
+      given-names: Naveen Venkatesh
+      affiliation: "Luleå University of Technology"
+    - family-names: Ghoul
+      given-names: Abdelhamid
+      affiliation: "Luleå University of Technology"
+    - family-names: Karim
+      given-names: Ramin
+      affiliation: "Luleå University of Technology"
